@@ -1,0 +1,70 @@
+/* General Body Styles */
+html, body {
+  height: 100%;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f0f2f5;
+  overflow-x: hidden;
+}
+
+.App {
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+}
+
+/* Shared UI utilities */
+.btn {
+  padding: 10px 14px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  background: #1890ff;
+  color: #fff;
+}
+.btn.secondary {
+  background: #fafafa;
+  color: #333;
+  border: 1px solid #d9d9d9;
+}
+
+.auth-card {
+  max-width: 900px;
+  margin: 30px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+
+.small-note {
+  color: #666;
+  font-size: 0.9rem;
+  margin-top: 8px;
+}
+
+.text-btn {
+  background: none;
+  border: none;
+  color: #1890ff;
+  cursor: pointer;
+  padding: 6px 8px;
+}
+
+.file-count { color: #666; font-size: 0.95rem; }
+
+.auth-title { margin: 0; color: #222; }
+.auth-sub { margin: 0; color: #666; font-size: 0.95rem; }
+
+
