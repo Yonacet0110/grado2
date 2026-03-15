@@ -51,7 +51,7 @@ function App() {
       )}
       <main className="app-main">
         {user ? (
-          (user.rol === 'admin') ? (
+          (user.rol === 'admin' || user.rol === 'super_admin') ? (
             <AdminDashboard onLogout={logout} />
           ) : (
             studentView === 'dashboard' ? (

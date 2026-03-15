@@ -152,6 +152,7 @@
 .btn-group { display:flex; gap:8px; }
 .btn.primary { background: #0ea5e9; color: white; padding: 8px 12px; border-radius: 8px; border:none; }
 .btn.ghost { background: transparent; border: 1px solid #e6eef6; color: #0f172a; padding: 8px 12px; border-radius:8px; }
+.btn.secondary { background: #f3f4f6; color: #0f172a; padding: 8px 12px; border-radius:8px; border: 1px solid #d1d5db; }
 
 @media (max-width: 900px) {
   .admin-actions-row { grid-template-columns: repeat(2,1fr); }
