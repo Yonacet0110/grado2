@@ -13,6 +13,11 @@ router.post('/auth/register', async (req, res) => {
     return res.status(400).json({ error: 'Faltan campos obligatorios' });
   }
 
+  // Solo permitir rol 'estudiante' en registro público
+  if (rol !== 'estudiante') {
+    return res.status(400).json({ error: 'Rol inválido para registro público' });
+  }
+
   const conn = await pool.getConnection();
   try {
     const [exists] = await conn.query('SELECT id FROM usuarios WHERE email = ?', [email]);
